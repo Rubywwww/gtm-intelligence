@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GTM Intelligence Hub</title>
+<link rel="stylesheet" href="weekly.css"></head>
+<body>
+<header><div class="wrap top"><b>GTM Intelligence Hub</b><span>Fictional demo</span>
+<button id="digest">Slack digest</button></div></header>
+<main class="wrap">
+<nav aria-label="Workspace"></nav>
+<div class="heading"><h1 id="title"></h1>
+<select id="scope" aria-label="Workstream"><option value="">All workstreams</option></select></div>
+
+<div class="filters">
+<input type="search" id="query" aria-label="Search this view" placeholder="Search">
+<select id="segment" aria-label="Segment"></select>
+<select id="tier" aria-label="Tier"></select>
+<select id="threads" aria-label="Threading"><option value="">All threading</option><option>Multi-threaded</option><option>Single-threaded</option><option>Limited roles</option><option>None</option></select>
+<select id="filter" aria-label="Status"></select></div>
+<div id="rows"></div>
+<footer>Fictional demo · Local changes only · <button id="reset">Reset demo</button></footer>
+</main>
+<dialog id="detail" aria-labelledby="record"></dialog>
+<div id="feedback" role="status"></div>
+<script src="products.js"></script><script src="decision.js"></script><script src="weekly.js"></script><script src="overview.js"></script>
+</body></html>
