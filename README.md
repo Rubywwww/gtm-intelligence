@@ -1,5 +1,7 @@
 # GTM Intelligence Hub
 
+**[Open dashboard ↗](https://rubywwww.github.io/AI-powered-GTM-system/)** · Interactive demo with fictional data. No sign-in required.
+
 As teams launch more products, buyer signals get scattered across account lists and campaigns. Sales spends time researching prospects while Marketing struggles to see which interactions warrant a personal follow-up.
 
 **Goal** — Make each product a repeatable source of revenue. AI helps teams identify high-fit accounts, spot buying intent and tailor outreach to each stakeholder. Sales and Marketing can then coordinate the next step across products, giving priority buyers personal attention while scaling routine outreach.
@@ -31,6 +33,6 @@ For **Tiers 1 and 2**, an SDR reviews a HubSpot task, confirms or revises the ti
 
 ## Try the demo
 
-Download the ZIP, extract it and open `index.html`. Explore **Overview**, open **Review** to assess a recommendation, or choose **Plays** to edit a shared sequence. Changes affect pending waves in that product, segment and tier. **Slack digest** previews a copyable brief.
+[Launch the dashboard](https://rubywwww.github.io/AI-powered-GTM-system/) or download the ZIP and open `index.html` locally. Explore **Overview**, open **Review** to assess a recommendation, or choose **Plays** to edit a shared sequence. Changes affect pending waves in that product, segment and tier. **Slack digest** previews a copyable brief.
 
 Fictional data and local browser edits only. The integrations, AI generation and routing above are proposed. No messages are sent or CRM records changed.
